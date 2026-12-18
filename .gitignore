@@ -1,0 +1,5 @@
+node_modules/
+dist/
+qr-output/
+*.tsbuildinfo
+.DS_Store
